@@ -17,6 +17,14 @@ Customer complaints are controlled quality records, not ordinary support tickets
 
 ## Architecture
 
+### Target system architecture
+
+This diagram shows the full intended architecture, including planned services (auth, OCR, file storage, notifications, reports) described in [Next production steps](#next-production-steps).
+
+![AIVOA Architecture Diagram](docs/architecture-diagram.png)
+
+### What's actually running in this build
+
 ```text
 React + Redux UI  →  FastAPI API  →  SQLAlchemy → PostgreSQL
                          ↓
